@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="DigitalQuintino">
+  <rect width="128" height="128" rx="30" fill="#201d23"/>
+  <path d="M28 39c14-8 26-8 39 0v53c-13-8-25-8-39 0z" fill="#d6f06c"/>
+  <path d="M100 39c-14-8-26-8-39 0v53c13-8 25-8 39 0z" fill="#fa7058"/>
+  <path d="M64 39v56" stroke="#fffdf8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M36 52c9-4 17-3 24 1M36 64c9-4 17-3 24 1M92 52c-9-4-17-3-24 1M92 64c-9-4-17-3-24 1" fill="none" stroke="#201d23" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="98" cy="29" r="9" fill="#ffd15d"/>
+</svg>

@@ -1,0 +1,21 @@
+{
+  "id": "./index.html",
+  "name": "DigitalQuintino — Conhecimento que move você",
+  "short_name": "DigitalQuintino",
+  "description": "Conhecimento, histórias e ideias em movimento na DigitalQuintino.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8f5ef",
+  "theme_color": "#201d23",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
